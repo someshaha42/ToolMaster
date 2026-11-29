@@ -1,0 +1,8 @@
+{
+  "name": "Tool Master",
+  "description": "Standalone Android media crop tool built with Kotlin and Jetpack Compose featuring image and video cropping, timeline trimming, custom bitrate/codec export, and live preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
